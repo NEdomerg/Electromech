@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "electromech:block/creative_generator"
+    }
+  }
+}

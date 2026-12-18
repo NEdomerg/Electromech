@@ -1,0 +1,17 @@
+{
+  "block.electromech.creative_generator": "Креативный генератор",
+  "block.electromech.solar_panel": "Солнечная панель",
+  "block.electromech.cable": "Кабель",
+  "block.electromech.electric_motor": "Электромотор",
+  "block.electromech.shaft": "Вал",
+  "block.electromech.crusher": "Дробилка",
+  "message.electromech.energy": "Энергия: %s / %s Э",
+  "message.electromech.creative_generator": "Бесконечный источник энергии",
+  "message.electromech.motor": "Энергия: %s / %s Э, скорость: %s об/мин",
+  "message.electromech.kinetic": "Скорость: %s об/мин",
+  "block.electromech.water_wheel": "Водяное колесо",
+  "block.electromech.generator": "Генератор",
+  "message.electromech.wheel": "Поток: %s, мощность: %s SU, скорость: %s об/мин",
+  "message.electromech.generator": "Ур. %s | Энергия: %s / %s Э | выработка: %s Э/тик | нагрузка: %s SU | скорость: %s об/мин",
+  "message.electromech.upgraded": "Генератор улучшен до уровня %s!"
+}

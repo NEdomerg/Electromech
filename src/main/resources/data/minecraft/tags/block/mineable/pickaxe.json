@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "electromech:creative_generator",
+    "electromech:solar_panel",
+    "electromech:cable",
+    "electromech:electric_motor",
+    "electromech:shaft",
+    "electromech:crusher",
+    "electromech:water_wheel",
+    "electromech:generator"
+  ]
+}

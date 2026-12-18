@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "electromech:block/shaft"
+    },
+    "axis=z": {
+      "model": "electromech:block/shaft",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "electromech:block/shaft",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

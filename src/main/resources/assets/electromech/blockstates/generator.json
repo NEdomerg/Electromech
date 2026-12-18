@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "tier=1": {
+      "model": "electromech:block/generator_tier1"
+    },
+    "tier=2": {
+      "model": "electromech:block/generator_tier2"
+    },
+    "tier=3": {
+      "model": "electromech:block/generator_tier3"
+    }
+  }
+}

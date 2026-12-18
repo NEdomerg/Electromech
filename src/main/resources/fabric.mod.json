@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "electromech",
+  "version": "${version}",
+  "name": "ElectroMech",
+  "description": "Механизмы в стиле Create, работающие на электричестве: генераторы, кабели, электромоторы, валы и станки.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.electromech.ElectroMech"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

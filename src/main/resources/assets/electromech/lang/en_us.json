@@ -1,0 +1,17 @@
+{
+  "block.electromech.creative_generator": "Creative Generator",
+  "block.electromech.solar_panel": "Solar Panel",
+  "block.electromech.cable": "Cable",
+  "block.electromech.electric_motor": "Electric Motor",
+  "block.electromech.shaft": "Shaft",
+  "block.electromech.crusher": "Crusher",
+  "message.electromech.energy": "Energy: %s / %s E",
+  "message.electromech.creative_generator": "Infinite energy source",
+  "message.electromech.motor": "Energy: %s / %s E, speed: %s RPM",
+  "message.electromech.kinetic": "Speed: %s RPM",
+  "block.electromech.water_wheel": "Water Wheel",
+  "block.electromech.generator": "Generator",
+  "message.electromech.wheel": "Flow: %s, power: %s SU, speed: %s RPM",
+  "message.electromech.generator": "Tier %s | Energy: %s / %s E | output: %s E/t | load: %s SU | speed: %s RPM",
+  "message.electromech.upgraded": "Generator upgraded to tier %s!"
+}
